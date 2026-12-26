@@ -1,0 +1,5 @@
+config.json
+lib/
+*.zip
+__pycache__/
+*.new
